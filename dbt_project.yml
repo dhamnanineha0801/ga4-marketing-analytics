@@ -1,0 +1,19 @@
+name: ga4_marketing
+version: "1.0.0"
+profile: ga4_marketing
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+
+vars:
+  start_date: "20201101"
+  end_date: "20210131"
+  partition_tables: false
+
+models:
+  ga4_marketing:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
