@@ -1,0 +1,48 @@
+version: 2
+
+models:
+  - name: fct_sessions
+    description: One row per GA4 session (user_pseudo_id plus ga_session_id).
+    columns:
+      - name: session_key
+        data_tests: [unique, not_null]
+      - name: session_date
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_day
+      - name: session_channel
+        description: Channel of the first known source in the session.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Direct', 'Paid Search', 'Organic Search', 'Email', 'Affiliates', 'Referral', 'Other', 'Unassigned']
+
+  - name: fct_orders
+    description: One row per transaction, duplicates removed.
+    columns:
+      - name: transaction_id
+        data_tests: [unique, not_null]
+      - name: session_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('fct_sessions')
+                field: session_key
+
+  - name: dim_date
+    description: One row per calendar day in the reporting window.
+    columns:
+      - name: date_day
+        data_tests: [unique, not_null]
+
+  - name: mart_channel_daily
+    description: Daily sessions, funnel steps, orders and revenue by channel and device. Counts only; calculate rates in the BI layer.
+    columns:
+      - name: session_date
+        data_tests: [not_null]
+      - name: sessions
+        data_tests: [not_null]
