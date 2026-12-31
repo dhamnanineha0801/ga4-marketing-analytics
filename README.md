@@ -10,11 +10,11 @@ A small, tested marketing data pipeline. It turns raw Google Analytics 4 events 
 
 <!-- Tick a box only when that stage works. -->
 
-- [ ] BigQuery project and dbt connection
-- [ ] Five dbt models with 16 tests
-- [ ] Airflow DAG
-- [ ] GitHub Actions check on pull requests
-- [ ] Power BI dashboard
+- [x] BigQuery project and dbt connection
+- [x] Five dbt models with 16 tests
+- [x] Airflow DAG
+- [x] GitHub Actions check on pull requests
+- [x] Power BI dashboard
 
 ## What it answers
 
@@ -72,30 +72,29 @@ Data period: 1 November 2020 to 31 January 2021
 
 | Measure | Value |
 | --- | --- |
-| Raw events | TODO |
-| Sessions | TODO |
-| Orders | TODO |
-| Revenue (USD) | TODO |
-| Purchase events excluded for missing IDs | TODO |
+| Raw events | 4,295,584 |
+| Sessions | 360,129 |
+| Orders | 4,451 |
+| Revenue (USD) | 307,640.00 |
+| Purchase events excluded for missing IDs | 906 |
 
-**Main finding:** TODO
+**Main finding:** 
+Referral traffic produced 53.8% of revenue from 23.3% of sessions, converting at nearly twice the rate of Organic Search (2.73 orders per 100 sessions, compared with 1.48).
 
-<!-- Remove the comment marks around each image after you upload it to docs/images.
+<!-- Remove the comment marks around each image after you upload it to docs/images.-->
 
 ### Lineage
-![dbt lineage](docs/images/lineage.png)
+[dbt lineage](docs/images/lineage.png)
 
 ### Airflow run
-![Airflow run](docs/images/airflow_run.png)
+[Airflow run](docs/images/airflow_run.png)
 
 ### Test catching a mistake
-![Failed check](docs/images/ci_failed.png)
-![Passed check](docs/images/ci_passed.png)
+[Failed check](docs/images/ci_failed.png)
+[Passed check](docs/images/ci_passed.png)
 
 ### Dashboard
-![Power BI dashboard](docs/images/dashboard.png)
-
--->
+[Power BI dashboard](docs/images/dashboard.png)
 
 ## Run it yourself
 
