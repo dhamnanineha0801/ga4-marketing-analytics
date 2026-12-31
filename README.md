@@ -84,17 +84,17 @@ Referral traffic produced 53.8% of revenue from 23.3% of sessions, converting at
 <!-- Remove the comment marks around each image after you upload it to docs/images.-->
 
 ### Lineage
-[dbt lineage](docs/images/lineage.png)
+![dbt lineage](docs/images/lineage.png)
 
 ### Airflow run
-[Airflow run](docs/images/airflow_run.png)
+![Airflow run](docs/images/airflow_run.png)
 
 ### Test catching a mistake
-[Failed check](docs/images/ci_failed.png)
-[Passed check](docs/images/ci_passed.png)
+![Failed check](docs/images/ci_failed.png)
+![Passed check](docs/images/ci_passed.png)
 
 ### Dashboard
-[Power BI dashboard](docs/images/dashboard.png)
+![Power BI dashboard](docs/images/dashboard.png)
 
 ## Run it yourself
 
