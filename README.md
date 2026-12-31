@@ -79,7 +79,8 @@ Data period: 1 November 2020 to 31 January 2021
 | Purchase events excluded for missing IDs | 906 |
 
 **Main finding:** 
-Referral traffic produced 53.8% of revenue from 23.3% of sessions, converting at nearly twice the rate of Organic Search (2.73 orders per 100 sessions, compared with 1.48).
+- About four in five sessions that viewed a product did not add one to the cart, the largest drop in the funnel.
+- 26% of sessions had no recorded traffic source and produced only one order. This gap should be resolved before comparing channels.
 
 <!-- Remove the comment marks around each image after you upload it to docs/images.-->
 
