@@ -27,5 +27,5 @@ select
 from {{ ref('fct_sessions') }} as s
 left join orders as o
     on s.session_key = o.session_key
-where s.device_category = 'desktop'
+-- keep all devices here; filter by device in Power BI
 group by 1, 2, 3, 4
