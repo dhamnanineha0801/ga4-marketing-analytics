@@ -90,7 +90,10 @@ Referral traffic produced 53.8% of revenue from 23.3% of sessions, converting at
 ![Airflow run](docs/images/airflow_run.png)
 
 ### Test catching a mistake
+**Failed check**
 ![Failed check](docs/images/ci_failed.png)
+
+**Passed check**
 ![Passed check](docs/images/ci_passed.png)
 
 ### Dashboard
